@@ -1,8 +1,8 @@
-# UkeTrainer
+# Fret Reflex
 
-**Fret Reflex**: a game for learning the ukulele fretboard (GCEA, high or low G) until finding notes is a reflex.
+A game for learning the ukulele fretboard (GCEA, high or low G) until finding notes is a reflex.
 
-**Play it:** https://ernestryles.github.io/UkeTrainer/
+**Play it:** https://ernestryles.github.io/FretReflex/
 
 ## What's in it
 - **Learn:** a lesson path that climbs the neck four frets at a time. Each unit has note lessons, chord lessons and a challenge with three hearts that unlocks the next frets.

@@ -1,7 +1,7 @@
-// UkeTrainer service worker: works offline, and always tries the network first for the app page
+// Fret Reflex service worker: works offline, and always tries the network first for the app page
 // so a refresh picks up the newest version. Bump VERSION with APP_VERSION in index.html.
-const VERSION = '0.1.0';
-const CACHE = 'uketrainer-' + VERSION;
+const VERSION = '0.1.1';
+const CACHE = 'fretreflex-' + VERSION;
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
