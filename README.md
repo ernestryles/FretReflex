@@ -13,6 +13,11 @@
 ## Install on iPhone
 Open the link in Safari, tap **Share → Add to Home Screen**, then launch it once while online. After that it opens full-screen and works offline. Progress is saved on the device.
 
+## Updating
+Pull down at the top of any screen to check for a new version. The version number is at the bottom of each screen.
+
+When releasing a change, bump `APP_VERSION` in `index.html` and `VERSION` in `sw.js` to the same number.
+
 ## Files
 - `index.html`: the whole app
 - `sw.js`: service worker for offline use
