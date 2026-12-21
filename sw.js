@@ -1,6 +1,6 @@
 // Fret Reflex service worker: works offline, and always tries the network first for the app page
 // so a refresh picks up the newest version. Bump VERSION with APP_VERSION in index.html.
-const VERSION = '0.1.1';
+const VERSION = '0.1.2';
 const CACHE = 'fretreflex-' + VERSION;
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
 

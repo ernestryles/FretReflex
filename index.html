@@ -906,7 +906,7 @@ function bestStreak(){const ks=Object.keys(S.days).filter(k=>S.days[k].xp>=S.set
 function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),1600);}
 
 /* ---------- version + pull to update ---------- */
-const APP_VERSION='0.1.1';
+const APP_VERSION='0.1.2';
 const view=$('#view'),ptr=$('#ptr'),ptrt=$('#ptrt');
 const ARROW='<path d="M8 2.5v10M3.5 8.5L8 13l4.5-4.5"/>',SPIN='<path d="M8 2a6 6 0 1 0 6 6"/>';
 function addVersion(){const v=document.createElement('div');v.className='ver';v.textContent='v'+APP_VERSION;view.appendChild(v);
