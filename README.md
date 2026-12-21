@@ -21,4 +21,4 @@ When releasing a change, bump `APP_VERSION` in `index.html` and `VERSION` in `sw
 ## Files
 - `index.html`: the whole app
 - `sw.js`: service worker for offline use
-- `manifest.webmanifest`, `icon-*.png`: home-screen app details
+- `manifest.webmanifest`, `uke-icon-*.png`: home-screen app details

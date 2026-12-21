@@ -7,7 +7,7 @@
   "background_color": "#0b0b0d",
   "theme_color": "#7b6cf6",
   "icons": [
-    {"src": "icon-180.png", "sizes": "180x180", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+    {"src": "uke-icon-180.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "uke-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
   ]
 }
